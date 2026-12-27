@@ -1,6 +1,6 @@
 # HERBERT
 
-Moteur local en Python (bibliothèque standard seulement, pytest pour les tests) qui encadre l'usage de Claude Code sur des projets
+Moteur local en Python (bibliothèque standard et pydantic v2, pytest pour les tests) qui encadre l'usage de Claude Code sur des projets
 personnels : hooks de sécurité, tâches, preuves de changement, orchestration headless. Projet en français.
 
 ## Où chercher
